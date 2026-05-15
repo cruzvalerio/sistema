@@ -1,0 +1,11 @@
+<?php
+session_start();
+
+$conexion = new mysqli("localhost", "root", "", "virexa_foods");
+
+if ($conexion->connect_error) {
+    die("Error de conexión: " . $conexion->connect_error);
+}
+
+$conexion->set_charset("utf8");
+?>
